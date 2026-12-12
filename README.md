@@ -11,7 +11,7 @@ As I'm still in an educational process, I like to be self-taught, so I'm now rei
 
 ## Projects
 
-### Gordo Arepa
+### GArepas
 
 Sales, inventory, production and the daily cash close for a family business. A sale is a single database transaction: it checks stock under row locks, prices the order from the catalog and updates inventory in the same commit.
 
