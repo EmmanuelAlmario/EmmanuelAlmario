@@ -7,11 +7,11 @@ I'm studying Software Development Technology at Fundación Tecnológico de Comfe
 
 ## Now
 
-As I'm still in an educational process, I like to be self-taught, so I'm now reinforcing my backend and database fundamentals. My objective now is to become a Backend Middle Developer. About projects, I made Gordo Arepa, the operations console for a family arepa business in Cartagena. I'm designing sincruce, a schedule generator for students at my university. There's no code yet.
+As I'm still in an educational process, I like to be self-taught, so I'm now reinforcing my backend and database fundamentals. My objective now is to become a Backend Middle Developer. About projects, I made GArepas Management, the operations console for GArepas, a family arepa business in Cartagena. I'm designing sincruce, a schedule generator for students at my university. There's no code yet.
 
 ## Projects
 
-### GArepas
+### GArepas Management
 
 Sales, inventory, production and the daily cash close for a family business. A sale is a single database transaction: it checks stock under row locks, prices the order from the catalog and updates inventory in the same commit.
 
