@@ -1,97 +1,36 @@
-> *Learning by building real-world software.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v1.svg">
+  <img alt="Emanuel Almario, backend developer. Java, Spring Boot, PostgreSQL." src="assets/banner-light-v1.svg" width="100%">
+</picture>
 
----
+I'm studying Software Development Technology at Fundación Tecnológico de Comfenalco in Cartagena, Colombia. I write backend code in Java and Spring Boot, and I'm looking for an opportunity to work with a development team where I can improve my teamwork and technical skills.
 
-# 👨‍💻 About Me
+## Now
 
-I'm a **4th semester Software Development student** passionate about technology and continuous learning.
+As I'm still in an educational process, I like to be self-taught, so I'm now reinforcing my backend and database fundamentals. My objective now is to become a Backend Middle Developer. About projects, I made Gordo Arepa, the operations console for a family arepa business in Cartagena. I'm designing sincruce, a schedule generator for students at my university. There's no code yet.
 
-- 💡 Self-taught, organized and consistent.
-- 🎓 Currently studying Software Development.
-- 🚀 Interested in Backend Development, Artificial Intelligence and Software Architecture.
-- 🧠 Improving my logical thinking through programming challenges while building real-world projects.
-- 🏋️ Outside programming, I enjoy going to the gym, spending time with my pet, playing video games and exploring Artificial Intelligence.
+## Projects
 
----
+### Gordo Arepa
 
-# 🛠 Tech Stack
+Sales, inventory, production and the daily cash close for a family business. A sale is a single database transaction: it checks stock under row locks, prices the order from the catalog and updates inventory in the same commit.
 
-### 💻 Languages
+Next.js, TypeScript, Drizzle, PostgreSQL. [Code](https://github.com/EmmanuelAlmario/GArepasAppV3)
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+### sincruce
 
-### ⚙️ Backend
+In design, no code yet. It will read the semester PDFs, combine every group of every course and propose the best schedule for what the student asks.
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+## Stack
 
-### 🎨 Frontend
+| Level | What it means | Tools |
+|---|---|---|
+| Intermediate | I do it without AI, explain it and debug my own mistakes. | Java, Spring Boot, Architecture, Data modeling, Requirements, AI-assisted development, Linux, Railway |
+| Basic | I understand the concepts; for something new I keep the docs open. | Spring Security, JPA, SQL, HTTP & REST, Git & GitHub, Tailwind CSS, Redis, Scrum |
+| Language | | English B2 |
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+I've also used TypeScript, Next.js, React, Drizzle, Zod, Docker, Thymeleaf and Flyway, with AI help.
 
-### 🗄️ Database
+## Contact
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🛠️ Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
----
-
-#  Currently Learning
-
-- Spring Security (Advanced)
-- Docker
-- TypeScript
-- AI Integration
-- AI Agents & MCP
-- Software Architecture
-- Backend Best Practices
-  
----
-
-## 📈 Activity Graph
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=EmmanuelAlmario&theme=tokyo-night&hide_border=true&radius=12&area=true"
-    width="95%"
-  />
-</p>
-
----
-
-## Contributions
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/EmmanuelAlmario/EmmanuelAlmario/output/github-contribution-grid-snake-dark.svg"
-    alt="Snake animation"
-  />
-</p>
-
----
-
-#  Contact
-
-<p align="center">
-
-<a href="mailto:emanuelalmarionovoa@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/EmmanuelAlmario">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
+emanuelalmarionovoa@gmail.com · Cartagena, Colombia
